@@ -1,5 +1,5 @@
-"""Utility for collecting and exposing tool call events."""
-"""
+"""Utility for collecting and exposing tool call events.
+
 实现了工具调用事件的追踪和同步机制
 Agent 调用工具
 1、ToolCallTracker.record() 记录事件

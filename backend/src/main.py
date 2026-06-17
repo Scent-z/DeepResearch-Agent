@@ -3,8 +3,13 @@
 
 from __future__ import annotations
 
-import json
 import sys
+from pathlib import Path
+
+# 添加 agent_structure 模块路径
+sys.path.insert(0, str(Path(__file__).parent.parent.parent))
+
+import json
 from contextlib import asynccontextmanager
 from typing import Any, Dict, Iterator, Optional
 
